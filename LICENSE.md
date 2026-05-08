@@ -1,4 +1,4 @@
-
+Enhance Obsidian for macOS with updated Obsidian for macOS Macro | real-time editing + calendar integration, the #1 macro. Includes real-time editing and calendar integration for
 
 
 
